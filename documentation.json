@@ -162,12 +162,14 @@
           {
             "tab": "Akademisyenler",
             "pages": [],
-            "icon": "lucide-users"
+            "icon": "lucide-users",
+            "path": "akademisyen"
           },
           {
             "tab": "Öğrenciler",
             "pages": [],
-            "icon": "graduation-cap-icon"
+            "icon": "graduation-cap-icon",
+            "path": "ogrenci"
           }
         ]
       },
