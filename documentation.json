@@ -13,7 +13,6 @@
       {
         "language": "Türkçe",
         "icon": "moon-star",
-        "path": "tr",
         "tabs": [
           {
             "tab": "Documentation",
@@ -158,7 +157,7 @@
             "tab": "İdari Kullanıcılar",
             "pages": [],
             "icon": "lucide-user",
-            "path": "idari-kullanici-kilavuzu"
+            "path": "idari"
           },
           {
             "tab": "Akademisyenler",
@@ -175,7 +174,6 @@
       {
         "language": "İngilizce",
         "pages": [],
-        "path": "en",
         "icon": "stars-icon"
       }
     ]
