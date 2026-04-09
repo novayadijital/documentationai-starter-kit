@@ -153,6 +153,21 @@
                 "icon": "history"
               }
             ]
+          },
+          {
+            "tab": "İdari Kullanıcılar",
+            "pages": [],
+            "icon": "lucide-user"
+          },
+          {
+            "tab": "Akademisyenler",
+            "pages": [],
+            "icon": "lucide-users"
+          },
+          {
+            "tab": "Öğrenciler",
+            "pages": [],
+            "icon": "graduation-cap-icon"
           }
         ]
       },
