@@ -1,5 +1,5 @@
 {
-  "name": "Starter Kit",
+  "name": "Novaya Üniversite Yönetim Sistemi Kılavuzları",
   "colors": {
     "light": {
       "brand": "#F97316"
@@ -163,5 +163,15 @@
         "icon": "stars-icon"
       }
     ]
+  },
+  "title": "Novaya Üniversite Yönetim Sistemi Kılavuzları",
+  "seo": {
+    "robots:index": false,
+    "robots:follow": false,
+    "sitemap:enabled": false,
+    "llms-txt:enabled": false
+  },
+  "ai": {
+    "ai-assistant:enabled": true
   }
 }
