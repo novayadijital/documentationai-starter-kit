@@ -157,7 +157,8 @@
           {
             "tab": "İdari Kullanıcılar",
             "pages": [],
-            "icon": "lucide-user"
+            "icon": "lucide-user",
+            "path": "idari-kullanici-kilavuzu"
           },
           {
             "tab": "Akademisyenler",
